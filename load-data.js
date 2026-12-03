@@ -1,6 +1,6 @@
 // Este arquivo carrega os dados do JSON para a aplicação
 // Definindo a variável jsonData que será usada pelo index.html
-// Atualizado automaticamente em: 01/12/2026 23:56:17
+// Atualizado automaticamente em: 03/12/2026 05:06:39
 jsonData = {
   "Premier League": {
     "erro": "sem standings"
